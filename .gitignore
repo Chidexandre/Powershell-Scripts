@@ -1,0 +1,11 @@
+﻿# Ignore temporary or extra files
+*.log
+*.zip
+bin/
+obj/
+.vscode/
+*.psd1
+*.psm1
+# secrets (never commit passwords)
+.env
+credentials.json
